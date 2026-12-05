@@ -4,6 +4,13 @@ export default {
     tagline: '轻量、本地优先的跨平台 API 调试客户端',
     version: 'v0.1.0'
   },
+  seo: {
+    title: 'CCApiBox — 轻量、本地优先的跨平台 API 调试客户端',
+    description:
+      'CCApiBox 是一款轻量、本地优先的跨平台 API 调试客户端，支持 Windows、macOS、Linux 桌面端与 Chrome / Edge 浏览器扩展，原生绕过 CORS 限制，无需登录即开即用。',
+    keywords: 'CCApiBox, API 调试工具, Postman 替代品, HTTP 客户端, 跨平台 API 测试, Chrome 扩展, Edge 扩展, 本地优先',
+    ogLocale: 'zh_CN'
+  },
   nav: {
     home: '首页',
     features: '核心特性',
@@ -131,9 +138,8 @@ export default {
   },
   cta: {
     title: '准备好体验更轻快的 API 调试了吗？',
-    subtitle: '免费开源、无需账号、下载即用。选择适合你操作系统的版本，或直接安装浏览器扩展。',
-    primary: '前往下载中心',
-    secondary: '阅读使用文档'
+    subtitle: '无需注册账号、本地优先、下载即用。选择适合你操作系统的版本，或直接安装浏览器扩展。',
+    primary: '前往下载中心'
   },
   featuresPage: {
     kicker: 'Features',
@@ -173,13 +179,13 @@ export default {
         ]
       },
       {
-        tag: 'Architecture & Privacy',
-        title: '本地优先与开放架构',
+        tag: 'Local-First & Privacy',
+        title: '本地优先与隐私保护',
         points: [
           '桌面端自动将数据保存至本地用户目录 ccapibox-workspace.json',
           'Chrome / Edge 扩展使用 chrome.storage 持久化，完全不依赖外部服务器',
           '内置可选版本更新检查（https://www.ccapibox.com/version.json），商店版由商店自动更新',
-          'TypeScript + Vue 3 清晰分层（@ccapibox/core + @ccapibox/ui），易于二次开发与贡献'
+          '原生桌面与浏览器扩展统一引擎，启动迅速、占用极低'
         ]
       }
     ]
@@ -323,7 +329,7 @@ npm run package:linux         # Linux AppImage + .deb`
       },
       {
         title: '5. 联系我们',
-        body: '如果你对本隐私政策或 CCApiBox 的安全性有任何疑问，欢迎通过 GitHub Issues（https://github.com/Yoech/ccapibox/issues）与我们联系。'
+        body: '如果你对本隐私政策或 CCApiBox 的安全性有任何疑问，请通过官网 https://www.ccapibox.com 联系我们。'
       }
     ]
   },

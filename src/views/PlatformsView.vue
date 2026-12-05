@@ -2,14 +2,6 @@
 import { useI18n } from '../stores/i18n.js';
 
 const { t } = useI18n();
-
-const treeSnippet = `CCApiBox/
-├── packages/
-│   ├── core/        # Types, {{variable}} interpolation, cURL generator, PlatformAdapter
-│   └── ui/          # Shared Vue 3 Postman-style API workbench UI
-└── apps/
-    ├── desktop/     # Windows, macOS & Linux (Electron + IPC native HTTP + local JSON)
-    └── extension/   # Chrome & Edge MV3 extension (Service Worker HTTP + chrome.storage)`;
 </script>
 
 <template>
@@ -36,14 +28,6 @@ const treeSnippet = `CCApiBox/
         </tbody>
       </table>
     </section>
-
-    <section class="arch-section">
-      <div class="card">
-        <h2>{{ t.platformsPage.archTitle }}</h2>
-        <p class="arch-desc">{{ t.platformsPage.archDesc }}</p>
-        <pre class="code-block">{{ treeSnippet }}</pre>
-      </div>
-    </section>
   </div>
 </template>
 
@@ -51,7 +35,7 @@ const treeSnippet = `CCApiBox/
 .table-wrap {
   overflow-x: auto;
   padding: 0;
-  margin-bottom: 32px;
+  margin-bottom: 64px;
 }
 
 .platform-table {
@@ -87,20 +71,5 @@ const treeSnippet = `CCApiBox/
 .cell-strong {
   color: var(--text-primary) !important;
   font-weight: 700;
-}
-
-.arch-section {
-  padding-bottom: 56px;
-}
-
-.arch-section h2 {
-  font-size: 22px;
-  margin-bottom: 10px;
-}
-
-.arch-desc {
-  color: var(--text-secondary);
-  margin-bottom: 18px;
-  font-size: 15px;
 }
 </style>

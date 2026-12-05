@@ -23,20 +23,8 @@ const { t } = useI18n();
       </div>
 
       <div class="footer-col">
-        <h4>{{ t.footer.resources }}</h4>
-        <RouterLink to="/docs">{{ t.nav.docs }}</RouterLink>
-        <a href="https://github.com/Yoech/ccapibox" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/Yoech/ccapibox/releases" target="_blank" rel="noopener noreferrer">
-          {{ t.footer.releases }}
-        </a>
-      </div>
-
-      <div class="footer-col">
         <h4>{{ t.footer.legal }}</h4>
         <RouterLink to="/privacy">{{ t.nav.privacy }}</RouterLink>
-        <a href="https://github.com/Yoech/ccapibox/issues" target="_blank" rel="noopener noreferrer">
-          {{ t.footer.issues }}
-        </a>
       </div>
     </div>
 
@@ -57,7 +45,7 @@ const { t } = useI18n();
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr 1fr;
   gap: 36px;
   margin-bottom: 40px;
 }
@@ -78,7 +66,7 @@ const { t } = useI18n();
 }
 
 .footer-desc {
-  max-width: 340px;
+  max-width: 360px;
   font-size: 14px;
   color: var(--text-secondary);
   line-height: 1.7;
@@ -126,13 +114,7 @@ const { t } = useI18n();
   font-size: 12px;
 }
 
-@media (max-width: 820px) {
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media (max-width: 520px) {
+@media (max-width: 720px) {
   .footer-grid {
     grid-template-columns: 1fr;
   }

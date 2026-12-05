@@ -36,15 +36,6 @@ const { t } = useI18n();
           <RouterLink to="/features" class="btn btn-secondary">
             {{ t.hero.ctaFeatures }}
           </RouterLink>
-
-          <a
-            href="https://github.com/Yoech/ccapibox"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-secondary"
-          >
-            {{ t.hero.ctaGithub }}
-          </a>
         </div>
 
         <div class="trust-pills">
@@ -157,7 +148,7 @@ const { t } = useI18n();
           <p>{{ t.cta.subtitle }}</p>
           <div class="cta-actions">
             <RouterLink to="/download" class="btn btn-primary">{{ t.cta.primary }}</RouterLink>
-            <RouterLink to="/docs" class="btn btn-secondary">{{ t.cta.secondary }}</RouterLink>
+            <RouterLink to="/features" class="btn btn-secondary">{{ t.hero.ctaFeatures }}</RouterLink>
           </div>
         </div>
       </div>

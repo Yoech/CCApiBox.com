@@ -245,6 +245,28 @@ pre {
   font-size: 13px;
   line-height: 1.65;
   color: var(--text-primary);
+  direction: ltr;
+  text-align: left;
+}
+
+[dir='rtl'] .workbench-shell {
+  direction: ltr;
+  text-align: left;
+}
+
+[dir='rtl'] .platform-table th,
+[dir='rtl'] .platform-table td {
+  text-align: right;
+}
+
+[dir='rtl'] .group-list li {
+  padding-left: 0;
+  padding-right: 18px;
+}
+
+[dir='rtl'] .group-list li::before {
+  left: auto;
+  right: 0;
 }
 
 .page-hero {

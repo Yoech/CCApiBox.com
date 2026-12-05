@@ -16,18 +16,6 @@ const detectedOsLabel = computed(() => {
   const map = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
   return map[detectedOs.value] || 'Windows';
 });
-
-const buildSnippet = `git clone https://github.com/Yoech/ccapibox.git
-cd ccapibox
-npm install
-
-# Build desktop installers
-npm run package:win
-npm run package:mac
-npm run package:linux
-
-# Build Chrome / Edge MV3 extension
-npm run build:extension`;
 </script>
 
 <template>
@@ -64,44 +52,15 @@ npm run build:extension`;
 
         <div class="download-action">
           <RouterLink
-            v-if="card.id === 'extension'"
-            to="/docs#extension"
-            class="btn btn-secondary"
-            style="width: 100%"
-          >
-            {{ card.cta }}
-          </RouterLink>
-          <a
-            v-else
-            href="https://github.com/Yoech/ccapibox/releases"
-            target="_blank"
-            rel="noopener noreferrer"
+            to="/platforms"
             class="btn"
             :class="card.id === detectedOs ? 'btn-primary' : 'btn-secondary'"
             style="width: 100%"
           >
             {{ card.cta }}
-          </a>
+          </RouterLink>
         </div>
       </article>
-    </section>
-
-    <section class="source-section card">
-      <div class="source-head">
-        <div>
-          <h2>{{ t.downloadPage.buildFromSourceTitle }}</h2>
-          <p>{{ t.downloadPage.buildFromSourceDesc }}</p>
-        </div>
-        <a
-          href="https://github.com/Yoech/ccapibox"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-secondary btn-sm"
-        >
-          {{ t.downloadPage.viewRepo }}
-        </a>
-      </div>
-      <pre class="code-block">{{ buildSnippet }}</pre>
     </section>
   </div>
 </template>
@@ -127,7 +86,7 @@ npm run build:extension`;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
-  margin-bottom: 32px;
+  padding-bottom: 64px;
 }
 
 .download-card {
@@ -183,29 +142,6 @@ npm run build:extension`;
   padding: 7px 10px;
   border-radius: 8px;
   background: var(--bg-elevated);
-}
-
-.source-section {
-  margin-bottom: 56px;
-}
-
-.source-head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 16px;
-  flex-wrap: wrap;
-}
-
-.source-head h2 {
-  font-size: 20px;
-  margin-bottom: 6px;
-}
-
-.source-head p {
-  font-size: 14.5px;
-  color: var(--text-secondary);
 }
 
 @media (max-width: 780px) {

@@ -4,6 +4,13 @@ export default {
     tagline: 'Lightweight, local-first cross-platform API client',
     version: 'v0.1.0'
   },
+  seo: {
+    title: 'CCApiBox — Lightweight, Local-First Cross-Platform API Client',
+    description:
+      'CCApiBox is a lightweight, local-first Postman-like API client for Windows, macOS, Linux, and Chrome / Edge extensions. Native HTTP without CORS limits and zero login required.',
+    keywords: 'CCApiBox, API client, Postman alternative, HTTP testing tool, REST client, Chrome extension, Edge extension, local-first',
+    ogLocale: 'en_US'
+  },
   nav: {
     home: 'Home',
     features: 'Features',
@@ -131,9 +138,8 @@ export default {
   },
   cta: {
     title: 'Ready for a lighter API client?',
-    subtitle: 'Free, open source, and local-first. Grab the desktop app for your OS or load the Chrome / Edge extension.',
-    primary: 'Go to Downloads',
-    secondary: 'Read the Docs'
+    subtitle: 'Local-first, zero login required, ready in seconds. Grab the desktop app for your OS or install the Chrome / Edge extension.',
+    primary: 'Go to Downloads'
   },
   featuresPage: {
     kicker: 'Features',
@@ -173,13 +179,13 @@ export default {
         ]
       },
       {
-        tag: 'Architecture & Privacy',
-        title: 'Local-First & Open Architecture',
+        tag: 'Local-First & Privacy',
+        title: 'Local-First & Privacy Built In',
         points: [
           'Desktop persists workspace state locally to userData/ccapibox-workspace.json',
           'Browser extension uses chrome.storage with zero external backend dependency',
           'Optional update check via https://www.ccapibox.com/version.json (store builds auto-update via store)',
-          'Modular Vue 3 + TypeScript monorepo (@ccapibox/core + @ccapibox/ui)'
+          'Unified native desktop and browser extension engine with fast startup and low footprint'
         ]
       }
     ]
@@ -323,7 +329,7 @@ npm run package:linux         # Linux AppImage + .deb`
       },
       {
         title: '5. Contact',
-        body: 'If you have questions about this Privacy Policy or security, please open an issue at https://github.com/Yoech/ccapibox/issues.'
+        body: 'If you have questions about this Privacy Policy or security, please visit https://www.ccapibox.com.'
       }
     ]
   },
