@@ -69,6 +69,17 @@ const detectedOsLabel = computed(() => {
               {{ card.ctaEdge }}
             </a>
           </div>
+          <a
+            v-else-if="card.id === 'windows'"
+            href="https://apps.microsoft.com/detail/9mt7k6k4jxn7"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+            :class="card.id === detectedOs ? 'btn-primary' : 'btn-secondary'"
+            style="width: 100%"
+          >
+            {{ card.cta }}
+          </a>
           <RouterLink
             v-else
             to="/platforms"
