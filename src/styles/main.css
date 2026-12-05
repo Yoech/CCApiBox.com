@@ -1,5 +1,5 @@
 :root,
-[data-theme='dark'] {
+[data-cc-theme='dark'] {
   color-scheme: dark;
   --bg-page: #121214;
   --bg-surface: #1c1c1e;
@@ -30,7 +30,7 @@
   --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, Monaco, monospace;
 }
 
-[data-theme='light'] {
+[data-cc-theme='light'] {
   color-scheme: light;
   --bg-page: #fafafa;
   --bg-surface: #ffffff;

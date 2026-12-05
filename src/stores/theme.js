@@ -13,7 +13,7 @@ const theme = ref(getInitialTheme());
 
 function applyTheme(val) {
   if (typeof document !== 'undefined') {
-    document.documentElement.setAttribute('data-theme', val);
+    document.documentElement.setAttribute('data-cc-theme', val);
   }
 }
 
