@@ -192,9 +192,9 @@ function getDownloadUrl(cardId, index) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
+  width: 52px;
+  height: 30px;
+  border-radius: 7px;
   color: #ffffff;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.18);
