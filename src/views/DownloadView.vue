@@ -51,7 +51,26 @@ const detectedOsLabel = computed(() => {
         </ul>
 
         <div class="download-action">
+          <div v-if="card.id === 'extension'" class="ext-actions">
+            <a
+              href="https://chromewebstore.google.com/detail/lgbjkgjpcabdbfhofbonnjfkhflglegc"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              {{ card.cta }}
+            </a>
+            <a
+              href="https://microsoftedge.microsoft.com/addons/detail/jkbmoopoafadjokpejkobcbdibgemnph"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              {{ card.ctaEdge }}
+            </a>
+          </div>
           <RouterLink
+            v-else
             to="/platforms"
             class="btn"
             :class="card.id === detectedOs ? 'btn-primary' : 'btn-secondary'"
@@ -142,6 +161,18 @@ const detectedOsLabel = computed(() => {
   padding: 7px 10px;
   border-radius: 8px;
   background: var(--bg-elevated);
+}
+
+.ext-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+@media (max-width: 520px) {
+  .ext-actions {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 780px) {

@@ -238,8 +238,9 @@ export default {
         id: 'extension',
         name: 'Chrome & Edge Extension',
         desc: 'Manifest V3 Browser Extension',
-        formats: ['Google Chrome', 'Microsoft Edge', 'Load unpacked from apps/extension/dist'],
-        cta: 'Extension Install Guide'
+        formats: ['Chrome Web Store (Google Chrome)', 'Microsoft Edge Add-ons (Microsoft Edge)'],
+        cta: 'Chrome Web Store',
+        ctaEdge: 'Edge Add-ons'
       }
     ],
     buildFromSourceTitle: 'Build From Source',

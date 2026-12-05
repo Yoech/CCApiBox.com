@@ -238,8 +238,9 @@ export default {
         id: 'extension',
         name: 'Chrome & Edge 扩展',
         desc: 'Manifest V3 浏览器扩展',
-        formats: ['适用于 Google Chrome', '适用于 Microsoft Edge', '支持开发者模式加载 dist 目录'],
-        cta: '查看扩展安装指南'
+        formats: ['Chrome Web Store 官方上架', 'Microsoft Edge Add-ons 官方上架'],
+        cta: 'Chrome 应用商店',
+        ctaEdge: 'Edge 加载项商店'
       }
     ],
     buildFromSourceTitle: '从源码自行构建',

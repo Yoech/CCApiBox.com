@@ -238,8 +238,9 @@ export default {
         id: 'extension',
         name: 'Chrome & Edge 확장',
         desc: 'Manifest V3 브라우저 확장',
-        formats: ['Google Chrome', 'Microsoft Edge', 'apps/extension/dist 폴더에서 압축 해제 로드'],
-        cta: '확장 설치 가이드'
+        formats: ['Chrome 웹 스토어 (Google Chrome)', 'Microsoft Edge 추가 기능 (Microsoft Edge)'],
+        cta: 'Chrome 웹 스토어',
+        ctaEdge: 'Edge 추가 기능'
       }
     ],
     buildFromSourceTitle: '소스에서 직접 빌드',

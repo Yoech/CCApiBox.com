@@ -238,8 +238,9 @@ export default {
         id: 'extension',
         name: 'Chrome & Edge 拡張機能',
         desc: 'Manifest V3 ブラウザ拡張機能',
-        formats: ['Google Chrome', 'Microsoft Edge', 'apps/extension/dist から展開して読み込み'],
-        cta: '拡張機能の導入手順'
+        formats: ['Chrome ウェブストア (Google Chrome)', 'Microsoft Edge アドオン (Microsoft Edge)'],
+        cta: 'Chrome ウェブストア',
+        ctaEdge: 'Edge アドオン'
       }
     ],
     buildFromSourceTitle: 'ソースからビルドする',

@@ -238,8 +238,9 @@ export default {
         id: 'extension',
         name: 'إضافة Chrome و Edge',
         desc: 'إضافة متصفح Manifest V3',
-        formats: ['Google Chrome', 'Microsoft Edge', 'التحميل من مجلد apps/extension/dist'],
-        cta: 'دليل تثبيت الإضافة'
+        formats: ['Chrome Web Store (Google Chrome)', 'Microsoft Edge Add-ons (Microsoft Edge)'],
+        cta: 'Chrome Web Store',
+        ctaEdge: 'Edge Add-ons'
       }
     ],
     buildFromSourceTitle: 'البناء من الكود المصدري',

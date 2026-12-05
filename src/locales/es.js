@@ -238,8 +238,9 @@ export default {
         id: 'extension',
         name: 'Extensión Chrome y Edge',
         desc: 'Extensión Manifest V3',
-        formats: ['Google Chrome', 'Microsoft Edge', 'Cargar descomprimida desde apps/extension/dist'],
-        cta: 'Guía de instalación'
+        formats: ['Chrome Web Store (Google Chrome)', 'Microsoft Edge Add-ons (Microsoft Edge)'],
+        cta: 'Chrome Web Store',
+        ctaEdge: 'Edge Add-ons'
       }
     ],
     buildFromSourceTitle: 'Compilar desde el código fuente',
