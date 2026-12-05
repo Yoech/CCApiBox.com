@@ -79,16 +79,17 @@ function getDownloadUrl(cardId, index) {
               :href="getDownloadUrl(card.id, idx)"
               target="_blank"
               rel="noopener noreferrer"
-              class="row-btn row-btn-primary"
+              class="row-icon-btn"
+              :title="`${t.nav.download} - ${fmt}`"
+              :aria-label="`${t.nav.download} - ${fmt}`"
             >
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="7 10 12 15 17 10" />
-                <line x1="12" y1="15" x2="12" y2="3" />
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
               </svg>
-              <span>{{ t.nav.download }}</span>
             </a>
-            <span v-else class="row-btn row-btn-disabled">
+            <span v-else class="row-btn-disabled">
               {{ t.downloadPage.comingSoon }}
             </span>
           </li>
@@ -187,36 +188,53 @@ function getDownloadUrl(cardId, index) {
   text-overflow: ellipsis;
 }
 
-.row-btn {
+.row-icon-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  height: 30px;
-  padding: 0 12px;
-  border-radius: 7px;
-  font-family: var(--font-sans);
-  font-size: 12px;
-  font-weight: 600;
-  white-space: nowrap;
-  flex-shrink: 0;
-  transition: background-color 0.15s ease, transform 0.15s ease;
-}
-
-.row-btn-primary {
-  background: var(--accent);
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 
-.row-btn-primary:hover {
-  background: var(--accent-hover);
+.row-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.45);
+  transform: translateY(-1px);
 }
 
-.row-btn-primary:active {
-  transform: translateY(1px);
+.row-icon-btn:active {
+  transform: translateY(0);
+}
+
+:global([data-cc-theme='light']) .row-icon-btn {
+  color: #18181b;
+  background: #ffffff;
+  border-color: var(--border-strong);
+}
+
+:global([data-cc-theme='light']) .row-icon-btn:hover {
+  background: var(--bg-subtle);
+  border-color: #18181b;
 }
 
 .row-btn-disabled {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 7px;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   background: var(--bg-subtle);
   color: var(--text-muted);
   border: 1px solid var(--border);
@@ -226,17 +244,6 @@ function getDownloadUrl(cardId, index) {
 @media (max-width: 780px) {
   .download-grid {
     grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 480px) {
-  .format-row {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .row-btn {
-    width: 100%;
   }
 }
 </style>
