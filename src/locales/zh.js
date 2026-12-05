@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: '轻量、本地优先的跨平台 API 调试客户端',
+    tagline: '免费、纯净、轻量的 HTTP & REST API 客户端',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — 轻量、本地优先的跨平台 API 调试客户端',
+    title: 'CCApiBox — 免费、纯净、轻量的 HTTP & REST API 客户端',
     description:
-      'CCApiBox 是一款轻量、本地优先的跨平台 API 调试客户端，支持 Windows、macOS、Linux 桌面端与 Chrome / Edge 浏览器扩展，原生绕过 CORS 限制，无需登录即开即用。',
-    keywords: 'CCApiBox, API 调试工具, Postman 替代品, HTTP 客户端, 跨平台 API 测试, Chrome 扩展, Edge 扩展, 本地优先',
+      '免费、纯净、轻量的 HTTP & REST API 客户端，支持无限请求、无限集合、无限环境变量与一键 cURL 导出。覆盖 Windows、macOS、Linux 与 Chrome / Edge 扩展，本地优先、无需登录。',
+    keywords: 'CCApiBox, 免费 API 调试工具, HTTP 客户端, REST API 客户端, 无限集合, Postman 替代品, cURL 导出, Chrome 扩展, Edge 扩展',
     ogLocale: 'zh_CN'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: '轻装上阵，专注每一次',
     titleHighlight: 'API 调试',
     subtitle:
-      'CCApiBox 是一款基于 Vue 3 + Electron + Manifest V3 构建的 Postman 风格 API 客户端。支持 Windows、macOS、Linux 与 Chrome / Edge 扩展，原生绕过 CORS 限制，100% 本地存储、无需强制登录。',
+      '免费、纯净、轻量的 HTTP & REST API 客户端，提供无限请求、无限集合、无限环境变量与一键 cURL 导出。支持 Windows、macOS、Linux 与 Chrome / Edge 扩展，原生绕过 CORS、100% 本地存储、无需登录。',
     ctaDownload: '立即下载',
     ctaFeatures: '探索功能',
     ctaGithub: '查看源码',
     trustPills: [
-      '原生 HTTP · 无 CORS 限制',
-      '本地优先 · 无需登录账号',
-      '桌面端与扩展共享同一套体验'
+      '完全免费 · 无限请求 / 集合 / 环境',
+      '纯净轻量 · 原生 HTTP 无 CORS 限制',
+      '本地优先 · 无需登录 · 一键 cURL 导出'
     ]
   },
   mockup: {

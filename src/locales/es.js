@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: 'Cliente API multiplataforma ligero y local-first',
+    tagline: 'Cliente HTTP & REST API gratuito, limpio y ligero',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — Cliente API Multiplataforma Ligero y Local-First',
+    title: 'CCApiBox — Cliente HTTP & REST API Gratuito, Limpio y Ligero',
     description:
-      'CCApiBox es un cliente API ligero y local-first estilo Postman para Windows, macOS, Linux y extensiones Chrome / Edge. HTTP nativo sin límites CORS y sin registro.',
-    keywords: 'CCApiBox, cliente API, alternativa a Postman, pruebas HTTP, cliente REST, extensión Chrome, extensión Edge',
+      'Cliente HTTP y REST API gratuito, limpio y ligero con solicitudes, colecciones y entornos ilimitados y exportación cURL. Disponible para Windows, macOS, Linux y Chrome / Edge.',
+    keywords: 'CCApiBox, cliente API gratis, cliente HTTP, cliente REST, solicitudes ilimitadas, alternativa a Postman, exportar cURL',
     ogLocale: 'es_ES'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: 'Rápido y enfocado en',
     titleHighlight: 'depuración de APIs',
     subtitle:
-      'CCApiBox es un cliente API estilo Postman construido con Vue 3, Electron y Manifest V3. Disponible en Windows, macOS, Linux y extensiones Chrome / Edge: HTTP nativo sin límites CORS, 100% local-first y sin inicio de sesión obligatorio.',
+      'Cliente HTTP & REST API gratuito, limpio y ligero con solicitudes, colecciones y entornos ilimitados y exportación cURL. Disponible en Windows, macOS, Linux y Chrome / Edge, sin límites CORS ni registro obligatorio.',
     ctaDownload: 'Descargar ahora',
     ctaFeatures: 'Explorar funciones',
     ctaGithub: 'Ver código',
     trustPills: [
-      'HTTP nativo · Sin límites CORS',
-      'Local-First · Sin cuenta obligatoria',
-      'Experiencia unificada en escritorio y navegador'
+      'Gratis · Solicitudes, colecciones y entornos ilimitados',
+      'Limpio y ligero · Sin límites CORS',
+      'Local-First · Sin cuenta · Exportación cURL'
     ]
   },
   mockup: {

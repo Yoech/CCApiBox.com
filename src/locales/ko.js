@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: '가볍고 로컬 우선인 크로스 플랫폼 API 클라이언트',
+    tagline: '무료, 깔끔하고 가벼운 HTTP & REST API 클라이언트',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — 가볍고 로컬 우선인 크로스 플랫폼 API 클라이언트',
+    title: 'CCApiBox — 무료, 깔끔하고 가벼운 HTTP & REST API 클라이언트',
     description:
-      'CCApiBox는 Windows, macOS, Linux 및 Chrome / Edge 확장을 지원하는 Postman 스타일의 경량 API 클라이언트입니다. CORS 제한 없는 네이티브 HTTP와 로그인 없는 로컬 저장을 제공합니다.',
-    keywords: 'CCApiBox, API 클라이언트, Postman 대안, HTTP 테스트 도구, REST 클라이언트, Chrome 확장, Edge 확장',
+      '무제한 요청, 컬렉션, 환경 변수 및 cURL 내보내기를 지원하는 무료·깔끔·경량 HTTP & REST API 클라이언트. Windows, macOS, Linux 및 Chrome / Edge 지원.',
+    keywords: 'CCApiBox, 무료 API 클라이언트, HTTP 클라이언트, REST API 클라이언트, 무제한 요청, Postman 대안, cURL 내보내기',
     ogLocale: 'ko_KR'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: '가볍고 빠르게 집중하는',
     titleHighlight: 'API 디버깅',
     subtitle:
-      'CCApiBox는 Vue 3, Electron, Manifest V3로 만든 Postman 스타일의 API 클라이언트입니다. Windows, macOS, Linux 및 Chrome / Edge 확장을 지원하며 CORS 제한 없이 네이티브 HTTP 요청을 보내고, 100% 로컬 저장으로 로그인 없이 바로 사용할 수 있습니다.',
+      '무료, 깔끔하고 가벼운 HTTP & REST API 클라이언트 — 무제한 요청, 무제한 컬렉션, 무제한 환경 변수 및 cURL 내보내기를 지원합니다. Windows, macOS, Linux, Chrome / Edge에서 CORS 제한 없이 로그인 없이 바로 사용하세요.',
     ctaDownload: '지금 다운로드',
     ctaFeatures: '기능 살펴보기',
     ctaGithub: '소스 코드',
     trustPills: [
-      '네이티브 HTTP · CORS 제한 없음',
-      '로컬 우선 · 로그인 불필요',
-      '데스크톱과 확장 프로그램의 일관된 UX'
+      '무료 · 무제한 요청 / 컬렉션 / 환경 변수',
+      '깔끔하고 가벼움 · CORS 제한 없음',
+      '로컬 우선 · 로그인 불필요 · cURL 내보내기'
     ]
   },
   mockup: {

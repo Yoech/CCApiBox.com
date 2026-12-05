@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: 'Leichtgewichtiger, lokaler Cross-Platform-API-Client',
+    tagline: 'Kostenloser, schlanker HTTP- & REST-API-Client',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — Leichtgewichtiger Local-First API-Client',
+    title: 'CCApiBox — Kostenloser, schlanker HTTP- & REST-API-Client',
     description:
-      'CCApiBox ist ein schneller, lokaler Postman-ähnlicher API-Client für Windows, macOS, Linux sowie Chrome / Edge Erweiterungen. Natives HTTP ohne CORS-Hürden und ohne Login.',
-    keywords: 'CCApiBox, API-Client, Postman-Alternative, HTTP-Testtool, REST-Client, Chrome-Erweiterung, Edge-Erweiterung',
+      'Kostenloser, aufgeräumter und leichtgewichtiger HTTP- & REST-API-Client mit unbegrenzten Anfragen, Collections, Umgebungen und cURL-Export für Windows, macOS, Linux und Chrome / Edge.',
+    keywords: 'CCApiBox, kostenloser API-Client, HTTP-Client, REST-API-Client, unbegrenzte Anfragen, Postman-Alternative, cURL-Export',
     ogLocale: 'de_DE'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: 'Schnell und fokussiert auf',
     titleHighlight: 'API-Debugging',
     subtitle:
-      'CCApiBox ist ein Postman-ähnlicher API-Client auf Basis von Vue 3, Electron und Manifest V3. Verfügbar für Windows, macOS, Linux sowie Chrome / Edge — natives HTTP ohne CORS-Hürden, 100 % Local-First und ohne Login-Zwang.',
+      'Kostenloser, aufgeräumter und leichtgewichtiger HTTP- & REST-API-Client mit unbegrenzten Anfragen, Collections, Umgebungen und cURL-Export. Für Windows, macOS, Linux und Chrome / Edge — ohne CORS-Limit und ohne Login.',
     ctaDownload: 'Jetzt herunterladen',
     ctaFeatures: 'Funktionen ansehen',
     ctaGithub: 'Quellcode',
     trustPills: [
-      'Natives HTTP · Kein CORS-Limit',
-      'Local-First · Kein Konto nötig',
-      'Einheitliche Desktop- & Extension-UX'
+      'Kostenlos · Unbegrenzte Anfragen, Collections & Umgebungen',
+      'Schlank & leicht · Kein CORS-Limit',
+      'Local-First · Kein Login · cURL-Export'
     ]
   },
   mockup: {

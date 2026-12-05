@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: '軽量・ローカルファーストのクロスプラットフォーム API クライアント',
+    tagline: '無料・シンプル・軽量な HTTP & REST API クライアント',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — 軽量・ローカルファーストのクロスプラットフォーム API クライアント',
+    title: 'CCApiBox — 無料・シンプル・軽量な HTTP & REST API クライアント',
     description:
-      'CCApiBox は Windows・macOS・Linux および Chrome / Edge 拡張機能に対応した Postman 風の軽量 API クライアントです。CORS 制限なし・アカウント登録不要・完全ローカル保存。',
-    keywords: 'CCApiBox, API クライアント, Postman 代替, HTTP デバッグ, REST クライアント, Chrome 拡張機能, Edge 拡張機能',
+      'リクエスト・コレクション・環境変数が無制限で cURL エクスポートに対応した、無料・シンプル・軽量な HTTP & REST API クライアント。Windows・macOS・Linux・Chrome / Edge 対応。',
+    keywords: 'CCApiBox, 無料 API クライアント, HTTP クライアント, REST API クライアント, 無制限リクエスト, Postman 代替, cURL エクスポート',
     ogLocale: 'ja_JP'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: '軽快に集中できる',
     titleHighlight: 'API デバッグ体験',
     subtitle:
-      'CCApiBox は Vue 3 + Electron + Manifest V3 で構築された Postman 風の API クライアントです。Windows / macOS / Linux と Chrome / Edge 拡張機能に対応し、CORS 制限をネイティブに回避。完全ローカル保存・アカウント登録不要です。',
+      '無料・シンプル・軽量な HTTP & REST API クライアント。リクエスト・コレクション・環境変数はすべて無制限、ワンクリック cURL エクスポート対応。Windows / macOS / Linux と Chrome / Edge 拡張で CORS 制限なし・ログイン不要。',
     ctaDownload: '今すぐダウンロード',
     ctaFeatures: '機能を見る',
     ctaGithub: 'ソースコード',
     trustPills: [
-      'ネイティブ HTTP · CORS 制限なし',
-      'ローカルファースト · ログイン不要',
-      'デスクトップと拡張機能で統一された操作感'
+      '完全無料 · リクエスト / コレクション / 環境変数 無制限',
+      'シンプル＆軽量 · CORS 制限なし',
+      'ローカルファースト · ログイン不要 · cURL エクスポート'
     ]
   },
   mockup: {

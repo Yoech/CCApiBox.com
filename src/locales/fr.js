@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: 'Client API multiplateforme léger et local-first',
+    tagline: 'Client HTTP & REST API gratuit, épuré et léger',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — Client API Multiplateforme Léger et Local-First',
+    title: 'CCApiBox — Client HTTP & REST API Gratuit, Épuré et Léger',
     description:
-      'CCApiBox est un client API léger et local-first inspiré de Postman pour Windows, macOS, Linux et extensions Chrome / Edge. HTTP natif sans limite CORS et sans compte.',
-    keywords: 'CCApiBox, client API, alternative Postman, test HTTP, client REST, extension Chrome, extension Edge',
+      'Client HTTP & REST API gratuit, épuré et léger avec requêtes, collections et environnements illimités et export cURL. Disponible sur Windows, macOS, Linux et Chrome / Edge.',
+    keywords: 'CCApiBox, client API gratuit, client HTTP, client REST, requêtes illimitées, alternative Postman, export cURL',
     ogLocale: 'fr_FR'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: 'Rapide, épuré, pensé pour le',
     titleHighlight: 'débogage d’API',
     subtitle:
-      'CCApiBox est un client API inspiré de Postman conçu avec Vue 3, Electron et Manifest V3. Disponible sur Windows, macOS, Linux et extensions Chrome / Edge — HTTP natif sans limite CORS, 100 % local-first et sans compte obligatoire.',
+      'Client HTTP & REST API gratuit, épuré et léger avec requêtes, collections et environnements illimités et export cURL. Disponible sur Windows, macOS, Linux et Chrome / Edge — sans limite CORS ni compte obligatoire.',
     ctaDownload: 'Télécharger',
     ctaFeatures: 'Découvrir',
     ctaGithub: 'Code source',
     trustPills: [
-      'HTTP natif · Sans blocage CORS',
-      'Local-First · Sans inscription',
-      'Expérience unifiée bureau & navigateur'
+      'Gratuit · Requêtes, collections & environnements illimités',
+      'Épuré & léger · Sans blocage CORS',
+      'Local-First · Sans inscription · Export cURL'
     ]
   },
   mockup: {

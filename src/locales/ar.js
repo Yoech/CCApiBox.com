@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: 'عميل API خفيف ومحلي أولاً عبر جميع المنصات',
+    tagline: 'عميل HTTP و REST API مجاني ونظيف وخفيف',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — عميل API خفيف ومحلي أولاً عبر المنصات',
+    title: 'CCApiBox — عميل HTTP و REST API مجاني ونظيف وخفيف',
     description:
-      'CCApiBox عميل API خفيف ومحلي أولاً بأسلوب Postman لأنظمة Windows و macOS و Linux وإضافات Chrome و Edge، مع HTTP أصلي بدون قيود CORS وبدون تسجيل دخول.',
-    keywords: 'CCApiBox, عميل API, بديل Postman, اختبار HTTP, REST API, إضافة Chrome, إضافة Edge',
+      'عميل HTTP و REST API مجاني ونظيف وخفيف مع طلبات ومجموعات وبيئات غير محدودة وتصدير cURL، لأنظمة Windows و macOS و Linux وإضافات Chrome و Edge.',
+    keywords: 'CCApiBox, عميل API مجاني, عميل HTTP, عميل REST API, طلبات غير محدودة, بديل Postman, تصدير cURL',
     ogLocale: 'ar_AR'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: 'سريع ومركّز على',
     titleHighlight: 'تصحيح واجهات API',
     subtitle:
-      'CCApiBox هو عميل API بأسلوب Postman مبني باستخدام Vue 3 و Electron و Manifest V3. متوفر لأنظمة Windows و macOS و Linux وإضافات Chrome و Edge — طلبات HTTP أصلية بدون قيود CORS، وتخزين محلي 100% دون الحاجة لتسجيل الدخول.',
+      'عميل HTTP و REST API مجاني ونظيف وخفيف مع طلبات ومجموعات وبيئات غير محدودة وتصدير cURL. متوفر لأنظمة Windows و macOS و Linux و Chrome / Edge — بدون قيود CORS وبدون تسجيل دخول.',
     ctaDownload: 'تحميل الآن',
     ctaFeatures: 'استكشف المميزات',
     ctaGithub: 'عرض الكود',
     trustPills: [
-      'HTTP أصلي · بدون قيود CORS',
-      'محلي أولاً · بدون تسجيل دخول',
-      'تجربة موحدة لسطح المكتب والمتصفح'
+      'مجاني · طلبات ومجموعات وبيئات غير محدودة',
+      'نظيف وخفيف · بدون قيود CORS',
+      'محلي أولاً · بدون تسجيل دخول · تصدير cURL'
     ]
   },
   mockup: {

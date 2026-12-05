@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: 'Лёгкий кроссплатформенный local-first API-клиент',
+    tagline: 'Бесплатный, чистый и лёгкий HTTP & REST API клиент',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — Лёгкий Local-First API-клиент для всех платформ',
+    title: 'CCApiBox — Бесплатный, чистый и лёгкий HTTP & REST API клиент',
     description:
-      'CCApiBox — лёгкий кроссплатформенный API-клиент в стиле Postman для Windows, macOS, Linux и расширений Chrome / Edge. Нативный HTTP без CORS и без регистрации.',
-    keywords: 'CCApiBox, API клиент, альтернатива Postman, тестирование HTTP, REST клиент, расширение Chrome, расширение Edge',
+      'Бесплатный, чистый и лёгкий HTTP & REST API клиент с неограниченными запросами, коллекциями, окружениями и экспортом cURL для Windows, macOS, Linux и Chrome / Edge.',
+    keywords: 'CCApiBox, бесплатный API клиент, HTTP клиент, REST API клиент, безлимитные запросы, альтернатива Postman, экспорт cURL',
     ogLocale: 'ru_RU'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: 'Быстрая и удобная',
     titleHighlight: 'отладка API',
     subtitle:
-      'CCApiBox — это API-клиент в стиле Postman на Vue 3, Electron и Manifest V3. Работает на Windows, macOS, Linux и в расширениях Chrome / Edge: нативные HTTP-запросы без ограничений CORS, 100% локальное хранение и без обязательного входа.',
+      'Бесплатный, чистый и лёгкий HTTP & REST API клиент с неограниченными запросами, коллекциями, окружениями и экспортом cURL. Работает на Windows, macOS, Linux и в Chrome / Edge — без CORS и без обязательного входа.',
     ctaDownload: 'Скачать сейчас',
     ctaFeatures: 'Возможности',
     ctaGithub: 'Исходный код',
     trustPills: [
-      'Нативный HTTP · Без CORS',
-      'Local-First · Без регистрации',
-      'Единый интерфейс на ПК и в браузере'
+      'Бесплатно · Безлимитные запросы, коллекции и окружения',
+      'Чистый и лёгкий · Без ограничений CORS',
+      'Local-First · Без входа · Экспорт cURL'
     ]
   },
   mockup: {

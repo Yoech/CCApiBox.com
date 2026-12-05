@@ -1,14 +1,14 @@
 export default {
   brand: {
     name: 'CCApiBox',
-    tagline: 'Lightweight, local-first cross-platform API client',
+    tagline: 'Free, clean, lightweight HTTP & REST API client',
     version: 'v0.1.0'
   },
   seo: {
-    title: 'CCApiBox — Lightweight, Local-First Cross-Platform API Client',
+    title: 'CCApiBox — Free, Clean, Lightweight HTTP & REST API Client',
     description:
-      'CCApiBox is a lightweight, local-first Postman-like API client for Windows, macOS, Linux, and Chrome / Edge extensions. Native HTTP without CORS limits and zero login required.',
-    keywords: 'CCApiBox, API client, Postman alternative, HTTP testing tool, REST client, Chrome extension, Edge extension, local-first',
+      'Free, clean, lightweight HTTP & REST API client with unlimited requests, collections, environments, and cURL export. Available on Windows, macOS, Linux, and Chrome / Edge.',
+    keywords: 'CCApiBox, free API client, HTTP client, REST API client, unlimited requests, Postman alternative, cURL export, Chrome extension, Edge extension',
     ogLocale: 'en_US'
   },
   nav: {
@@ -25,14 +25,14 @@ export default {
     titleLine1: 'Fast, focused',
     titleHighlight: 'API debugging',
     subtitle:
-      'CCApiBox is a Postman-like API client built with Vue 3, Electron, and Manifest V3. Available on Windows, macOS, Linux, and Chrome / Edge extensions—native HTTP without CORS limits, 100% local-first, zero mandatory login.',
+      'Free, clean, lightweight HTTP & REST API client with unlimited requests, collections, environments, and cURL export. Available on Windows, macOS, Linux, and Chrome / Edge—native HTTP without CORS limits and zero mandatory login.',
     ctaDownload: 'Download Now',
     ctaFeatures: 'Explore Features',
     ctaGithub: 'View Source',
     trustPills: [
-      'Native HTTP · No CORS Limits',
-      'Local-First · Zero Login Required',
-      'Unified Desktop & Extension UX'
+      'Free · Unlimited Requests, Collections & Envs',
+      'Clean & Lightweight · No CORS Limits',
+      'Local-First · Zero Login · cURL Export'
     ]
   },
   mockup: {
