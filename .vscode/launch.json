@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5175",
+      "webRoot": "${workspaceFolder}/src",
+      "userDataDir": "${workspaceFolder}/.vscode/chrome-debug-profile",
+      "runtimeArgs": ["--no-first-run", "--no-default-browser-check"],
+      "preLaunchTask": "web: vite-server"
+    },
+    {
+      "name": "Edge",
+      "type": "chrome",
+      "request": "launch",
+      "windows": {
+        "runtimeExecutable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      },
+      "url": "http://localhost:5175",
+      "webRoot": "${workspaceFolder}/src",
+      "userDataDir": "${workspaceFolder}/.vscode/edge-debug-profile",
+      "runtimeArgs": ["--no-first-run", "--no-default-browser-check"],
+      "preLaunchTask": "web: vite-server"
+    }
+  ]
+}
