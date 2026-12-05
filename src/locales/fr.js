@@ -210,6 +210,7 @@ export default {
     subtitle: 'Dernière version v0.1.0. Choisissez votre plateforme et testez vos API immédiatement.',
     detectedPrefix: 'Système détecté : ',
     recommended: 'Recommandé',
+    comingSoon: 'Bientôt',
     githubReleases: 'Télécharger sur GitHub Releases',
     viewRepo: 'Voir le dépôt GitHub',
     cards: [

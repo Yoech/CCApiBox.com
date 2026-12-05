@@ -210,6 +210,7 @@ export default {
     subtitle: 'Última versión v0.1.0. Elige tu plataforma y empieza a probar APIs en segundos.',
     detectedPrefix: 'Sistema operativo detectado: ',
     recommended: 'Recomendado',
+    comingSoon: 'Próximamente',
     githubReleases: 'Descargar desde GitHub Releases',
     viewRepo: 'Ver repositorio en GitHub',
     cards: [

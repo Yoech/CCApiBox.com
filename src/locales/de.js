@@ -210,6 +210,7 @@ export default {
     subtitle: 'Aktuelle Version v0.1.0. Wähle deine Plattform und starte sofort.',
     detectedPrefix: 'Erkanntes Betriebssystem: ',
     recommended: 'Empfohlen',
+    comingSoon: 'Demnächst',
     githubReleases: 'Von GitHub Releases laden',
     viewRepo: 'GitHub-Repository ansehen',
     cards: [

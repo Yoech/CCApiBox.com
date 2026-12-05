@@ -210,6 +210,7 @@ export default {
     subtitle: '最新バージョン v0.1.0。お使いの環境を選んで今すぐ始めましょう。',
     detectedPrefix: '検出された OS：',
     recommended: 'おすすめ',
+    comingSoon: '近日公開',
     githubReleases: 'GitHub Releases からダウンロード',
     viewRepo: 'GitHub リポジトリを見る',
     cards: [

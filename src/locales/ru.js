@@ -210,6 +210,7 @@ export default {
     subtitle: 'Актуальная версия v0.1.0. Выберите свою платформу и начните работу за секунды.',
     detectedPrefix: 'Обнаруженная ОС: ',
     recommended: 'Рекомендуется',
+    comingSoon: 'Скоро',
     githubReleases: 'Скачать с GitHub Releases',
     viewRepo: 'Репозиторий на GitHub',
     cards: [

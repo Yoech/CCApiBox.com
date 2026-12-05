@@ -16,6 +16,31 @@ const detectedOsLabel = computed(() => {
   const map = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
   return map[detectedOs.value] || 'Windows';
 });
+
+// Centralized download URLs mapped by card.id + format index
+const DOWNLOAD_LINKS = {
+  windows: [
+    null, // NSIS Installer
+    null, // Portable
+    'https://apps.microsoft.com/detail/9mt7k6k4jxn7' // Microsoft Store
+  ],
+  macos: [
+    null, // Universal DMG / ZIP
+    null // Mac App Store
+  ],
+  linux: [
+    null, // AppImage
+    null // .deb
+  ],
+  extension: [
+    'https://chromewebstore.google.com/detail/lgbjkgjpcabdbfhofbonnjfkhflglegc', // Chrome Web Store
+    'https://microsoftedge.microsoft.com/addons/detail/jkbmoopoafadjokpejkobcbdibgemnph' // Edge Add-ons
+  ]
+};
+
+function getDownloadUrl(cardId, index) {
+  return DOWNLOAD_LINKS[cardId]?.[index] || null;
+}
 </script>
 
 <template>
@@ -47,49 +72,27 @@ const detectedOsLabel = computed(() => {
         </div>
 
         <ul class="format-list">
-          <li v-for="fmt in card.formats" :key="fmt">{{ fmt }}</li>
+          <li v-for="(fmt, idx) in card.formats" :key="fmt" class="format-row">
+            <span class="format-label">{{ fmt }}</span>
+            <a
+              v-if="getDownloadUrl(card.id, idx)"
+              :href="getDownloadUrl(card.id, idx)"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="row-btn row-btn-primary"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>{{ t.nav.download }}</span>
+            </a>
+            <span v-else class="row-btn row-btn-disabled">
+              {{ t.downloadPage.comingSoon }}
+            </span>
+          </li>
         </ul>
-
-        <div class="download-action">
-          <div v-if="card.id === 'extension'" class="ext-actions">
-            <a
-              href="https://chromewebstore.google.com/detail/lgbjkgjpcabdbfhofbonnjfkhflglegc"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-primary"
-            >
-              {{ card.cta }}
-            </a>
-            <a
-              href="https://microsoftedge.microsoft.com/addons/detail/jkbmoopoafadjokpejkobcbdibgemnph"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >
-              {{ card.ctaEdge }}
-            </a>
-          </div>
-          <a
-            v-else-if="card.id === 'windows'"
-            href="https://apps.microsoft.com/detail/9mt7k6k4jxn7"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn"
-            :class="card.id === detectedOs ? 'btn-primary' : 'btn-secondary'"
-            style="width: 100%"
-          >
-            {{ card.cta }}
-          </a>
-          <RouterLink
-            v-else
-            to="/platforms"
-            class="btn"
-            :class="card.id === detectedOs ? 'btn-primary' : 'btn-secondary'"
-            style="width: 100%"
-          >
-            {{ card.cta }}
-          </RouterLink>
-        </div>
       </article>
     </section>
   </div>
@@ -134,7 +137,7 @@ const detectedOsLabel = computed(() => {
   align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .download-card h2 {
@@ -160,35 +163,80 @@ const detectedOsLabel = computed(() => {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  margin-bottom: 22px;
+  gap: 10px;
   flex: 1;
 }
 
-.format-list li {
+.format-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+}
+
+.format-label {
   font-family: var(--font-mono);
   font-size: 12.5px;
-  color: var(--text-secondary);
-  padding: 7px 10px;
-  border-radius: 8px;
-  background: var(--bg-elevated);
+  color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.ext-actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
+.row-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 7px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, transform 0.15s ease;
 }
 
-@media (max-width: 520px) {
-  .ext-actions {
-    grid-template-columns: 1fr;
-  }
+.row-btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.row-btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+.row-btn-primary:active {
+  transform: translateY(1px);
+}
+
+.row-btn-disabled {
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  cursor: default;
 }
 
 @media (max-width: 780px) {
   .download-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .format-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .row-btn {
+    width: 100%;
   }
 }
 </style>

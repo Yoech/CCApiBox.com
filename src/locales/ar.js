@@ -210,6 +210,7 @@ export default {
     subtitle: 'أحدث إصدار v0.1.0. اختر منصتك وابدأ اختبار واجهات API خلال ثوانٍ.',
     detectedPrefix: 'النظام المكتشف: ',
     recommended: 'موصى به',
+    comingSoon: 'قريباً',
     githubReleases: 'التحميل من GitHub Releases',
     viewRepo: 'عرض مستودع GitHub',
     cards: [

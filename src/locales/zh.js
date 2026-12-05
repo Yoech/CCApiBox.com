@@ -210,6 +210,7 @@ export default {
     subtitle: '当前最新版本 v0.1.0。选择你的平台，即刻开启轻量本地 API 调试体验。',
     detectedPrefix: '已为你识别当前系统：',
     recommended: '推荐',
+    comingSoon: '敬请期待',
     githubReleases: '前往 GitHub Releases 下载',
     viewRepo: '查看 GitHub 仓库',
     cards: [

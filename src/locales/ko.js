@@ -210,6 +210,7 @@ export default {
     subtitle: '최신 버전 v0.1.0. 플랫폼을 선택하고 바로 API 테스트를 시작하세요.',
     detectedPrefix: '감지된 운영체제: ',
     recommended: '추천',
+    comingSoon: '출시 예정',
     githubReleases: 'GitHub Releases에서 다운로드',
     viewRepo: 'GitHub 저장소 보기',
     cards: [
